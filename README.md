@@ -10,7 +10,10 @@ Painel pessoal para controlar pelo celular as sessões do Claude Code que rodam 
 
 O nome é uma homenagem ao edit.r, o primeiro editor de código do autor. Onde o nome é técnico (o comando, o serviço, as pastas de dados, o MCP e o prefixo das habilidades), ele é `editr`.
 
-Estado atual: backend e frontend funcionando; o PWA é React + Vite + shadcn/ui.
+> [!IMPORTANT]
+> Projeto arquivado. O edit.r virou um faz-tudo, e o sucessor, o puppet (`valb-mig/puppet`), volta à origem: controlar as IAs de vários aparelhos, só pelas conversas. O porquê está em [docs/aprendizados.md](docs/aprendizados.md).
+
+Estado final: backend e frontend funcionando; o PWA é React + Vite + shadcn/ui.
 
 ## Instalar na sua máquina
 
