@@ -10,10 +10,18 @@ Painel pessoal para controlar pelo celular as sessões do Claude Code que rodam 
 
 O nome é uma homenagem ao edit.r, o primeiro editor de código do autor. Onde o nome é técnico (o comando, o serviço, as pastas de dados, o MCP e o prefixo das habilidades), ele é `editr`.
 
-> [!IMPORTANT]
-> Projeto arquivado. O edit.r virou um faz-tudo, e o sucessor, o puppet (`valb-mig/puppet`), volta à origem: controlar as IAs de vários aparelhos, só pelas conversas. O porquê está em [docs/aprendizados.md](docs/aprendizados.md).
-
 Estado final: backend e frontend funcionando; o PWA é React + Vite + shadcn/ui.
+
+> [!IMPORTANT]
+> Projeto arquivado. O sucessor é o puppet (`valb-mig/puppet`).
+
+## Por que foi arquivado
+
+O edit.r nasceu de uma dor específica: longe do PC, não dava para acompanhar nem pedir nada às IAs que rodavam nele. Ele resolveu isso, mas foi ganhando editor, terminal, git, voz, WakaTime, app de PC e muito mais, até virar um pato: nada, anda e voa, mas faz tudo mais ou menos. Software que faz tudo fica difícil de manter e quase impossível de codar à mão.
+
+O puppet volta à origem: controlar as IAs remotamente, de vários aparelhos, só pelas conversas, numa codebase limpa.
+
+A história completa e o que ficou de aprendizado estão em [docs/aprendizados.md](docs/aprendizados.md).
 
 ## Instalar na sua máquina
 
